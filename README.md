@@ -46,3 +46,4 @@ Welkom bij de documentatie van het **NetOps & Infrastructure Lab Project**. Dit 
 - [`docs/planning.md`](docs/planning.md): Mijn manier van projectmatig werken en plannen.
 - [`docs/rack-architecture.md`](docs/rack-architecture.md): Technisch ontwerp en Packet Tracer simulaties van de fysieke racks.
 - [`docs/firmware-management.md`](docs/firmware-management.md): Automatisering, scripting, TFTP-setup en het firmware updateplan.
+- [`docs/hardware.md`](docs/hardware.md): Overzicht van wat ik deed met de hardware.
