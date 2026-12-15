@@ -17,8 +17,9 @@ In dit project was ik medeverantwoordelijk voor het opzetten en operationeel hou
 - **Data-conversie:** Scripts geconfigureerd om opgehaalde gegevens automatisch te exporteren naar een centraal Excel-overzicht.
 - **Physical Tracking:** Implementatie van QR-codes om hardware fysiek snel te scannen en te identificeren.
 
-### 3. Firmware Lifecycle & Target OS Management
-- **TFTP Server Setup:** Inrichten van een TFTP-server om netwerkapparatuur en switches te upgraden naar de nieuwste Target OS-image.
+### 3. Firmware Lifecycle, Security & Target OS Management
+- **SSH-Enablement & Security Upgrades:** Verouderde firmware op diverse routers en switches geüpgraded naar het veilige *Target OS* omdat deze toestellen nog geen versleuteld beheer via SSH ondersteunden. Hiermee is het netwerkbeheer gemoderniseerd en volledig beveiligd voor remote toegang en automatisering.
+- **TFTP Server Setup & Uitrol:** Zelfstandig een dedicated TFTP-server opgezet en geconfigureerd om nieuwe OS-images snel, stabiel en schaalbaar over het netwerk uit te rollen naar zowel routers als switches.
 - **Hardware Reset & Bootmanager Recovery:** HP-switches via de bootmanager hersteld naar fabrieksinstellingen wanneer inloggegevens ontbraken.
 - **Labeling & Overdracht:** Post-its en labels op apparatuur aangebracht met de nieuwe OS-status en inloggegevens om het team direct te informeren.
 
