@@ -24,7 +24,7 @@ Het opbouwen van een netwerk-rack vereist een goede verdeling van gewicht, warmt
 Hieronder zijn de fysieke foto's toegevoegd van de daadwerkelijk opgebouwde racks en de voorbereide switches:
 
 - **Volledig opgebouwd serverrack:**  
-  ![Server Rack Praktijk](img/rack.png)
+  ![Server Rack Praktijk](img/rack.jpg)
   
 - **Serverrack:**  
   ![Server Rack Praktijk](img/rack.jfif)
